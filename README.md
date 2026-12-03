@@ -33,6 +33,8 @@
 ## Latest Activity
 
 <!-- LATEST_ACTIVITY:START -->
+- Starred [JustVugg/colibri](https://github.com/JustVugg/colibri) — Dec 03, 2026
+- Starred [666ghj/MiroFish](https://github.com/666ghj/MiroFish) — Dec 03, 2026
 - Pushed to [chandansaipavanpadala/spectra](https://github.com/chandansaipavanpadala/spectra): new commits — Nov 27, 2026
 - Starred [paperclipai/paperclip](https://github.com/paperclipai/paperclip) — Nov 19, 2026
 - Starred [CiprianSpiridon/davinci-resolve-mcp](https://github.com/CiprianSpiridon/davinci-resolve-mcp) — Nov 11, 2026
