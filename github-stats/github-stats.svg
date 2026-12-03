@@ -65,7 +65,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 125.6839054409208;
+        stroke-dashoffset: 125.69996743187289;
       }
     }
   
@@ -141,7 +141,7 @@
     </svg>
   
       <text class="stat bold" x="25" y="12.5">Contributed to:</text>
-      <text class="stat" x="135" y="12.5" data-testid="contribs">7</text>
+      <text class="stat" x="135" y="12.5" data-testid="contribs">5</text>
     </g>
   </g>
         </svg>
